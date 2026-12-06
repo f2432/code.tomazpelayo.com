@@ -1,0 +1,60 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><title>Matemática com Python — A: Eleição do Delegado de Turma</title>
+<style id="liga-uniforme-v3-css">
+html, body { max-width:none !important; width:auto !important; min-width:0 !important; }
+body { margin:0 !important; padding:0 !important; background:transparent !important; color:#213247 !important;
+font:16px/1.58 Arial,Helvetica,sans-serif !important; }
+#liga-statement-v3 {box-sizing:border-box; width:calc(100% - 44px); max-width:1220px;
+margin:22px auto 32px; padding:30px 38px 36px; background:#edf2f9;
+border:1px solid #bdccdf; border-radius:5px; color:#213247;}
+#liga-statement-v3 h1 {font:700 30px/1.22 Arial,Helvetica,sans-serif !important; color:#183653 !important; margin:0 0 20px !important;}
+#liga-statement-v3 h2 {font:700 21px/1.28 Arial,Helvetica,sans-serif !important; color:#193b63 !important; margin:22px 0 9px !important;}
+#liga-statement-v3 p {margin:0 0 16px;}
+#liga-statement-v3 a {color:#11599a !important; text-decoration:underline;}
+#liga-statement-v3 img {max-width:360px !important; width:auto !important; height:auto !important; display:block; border-radius:6px;}
+#liga-statement-v3 code,#liga-statement-v3 pre {font-family:Consolas,'Courier New',monospace;}
+#liga-statement-v3 .liga-exemplo-v3 {margin:12px 0 20px; max-width:880px;}
+#liga-statement-v3 .liga-exemplo-v3 table {width:100%; border-collapse:collapse; table-layout:fixed;}
+#liga-statement-v3 .liga-exemplo-v3 th {text-align:left; background:#d6e4f3; color:#183653; padding:8px 12px; border:1px solid #b9cbe0;}
+#liga-statement-v3 .liga-exemplo-v3 td {vertical-align:top; background:#f9fbff; padding:10px 12px; border:1px solid #b9cbe0; overflow-wrap:anywhere;}
+#liga-statement-v3 .liga-exemplo-v3 pre {font-size:15px;line-height:1.55; white-space:pre-wrap; margin:0;}
+#liga-statement-v3 ul {margin:0 0 16px; padding-left:25px;}
+@media(max-width:700px){#liga-statement-v3{width:calc(100% - 20px);padding:20px 17px; margin:10px auto;}
+#liga-statement-v3 h1{font-size:25px !important;}}
+</style></head><body>
+<!-- MATEMATICA_COM_PYTHON_A_F_2026 -->
+<div id="liga-statement-v3">
+<h1>A — Eleição do Delegado de Turma</h1>
+<p><img src="esquema.png" width="360" alt="Duas candidaturas, urna e gráfico de percentagens de votos"></p>
+<p>Numa turma do 10.º ano, houve eleições para delegado de turma. Concorreram dois alunos e votaram 25 alunos no total. A Beatriz obteve 14 votos.</p>
+<p>Consegues criar um pequeno programa em Python que calcule a percentagem de votos da Beatriz e verifique se ela venceu logo à primeira volta por <strong>maioria absoluta (mais de 50% dos votos)</strong>?</p>
+<p>Para tornar o programa aplicável a outras eleições, considera que o número total de votos e os votos da Beatriz podem variar. Todos os votos são válidos e cada aluno votou num dos dois candidatos.</p>
+<p>A percentagem da Beatriz obtém-se dividindo os votos que recebeu pelo total de votos e multiplicando o resultado por 100. Se tiver mais de metade dos votos, vence por maioria absoluta; com menos de metade, vence o outro candidato; com metade exata, existe empate.</p>
+<h2>Entrada</h2>
+<p>Dois números inteiros, um por linha: primeiro, o número total de votos válidos; segundo, os votos recebidos pela Beatriz.</p>
+<h2>Saída</h2>
+<p>Na primeira linha, apresentar <code>TOTAL X</code>, substituindo <code>X</code> pelo número total de votos.</p>
+<p>Na segunda linha, apresentar <code>Beatriz P</code>, sendo <code>P</code> a percentagem com <strong>uma casa decimal</strong> e ponto como separador decimal, sem o símbolo %.</p>
+<p>Se a Beatriz tiver maioria absoluta, apresentar <code>VENCEDOR</code> e, na linha seguinte, <code>Beatriz</code>. Se vencer o outro candidato, apresentar <code>VENCEDOR</code> e, na linha seguinte, <code>Outro</code>. Se houver empate, apresentar apenas <code>EMPATE</code>. Não apresentar mensagens adicionais.</p>
+<h2>Restrições</h2><ul>
+<li>1 ≤ total de votos ≤ 100 000.</li>
+<li>0 ≤ votos da Beatriz ≤ total de votos.</li>
+<li>Todos os votos são atribuídos a um dos dois candidatos. Exatamente 50% não é maioria absoluta.</li>
+</ul>
+<h2>Exemplos</h2>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 1</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>25
+14</pre></td><td><pre>TOTAL 25
+Beatriz 56.0
+VENCEDOR
+Beatriz</pre></td></tr></tbody></table></div>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 2</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>25
+11</pre></td><td><pre>TOTAL 25
+Beatriz 44.0
+VENCEDOR
+Outro</pre></td></tr></tbody></table></div>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 3</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>24
+12</pre></td><td><pre>TOTAL 24
+Beatriz 50.0
+EMPATE</pre></td></tr></tbody></table></div>
+<h2>Nota</h2><p>A decisão sobre a maioria absoluta deve usar os votos efetivos, e não a percentagem arredondada. O exercício pode ser resolvido com variáveis, operações aritméticas e <code>if</code>/<code>else</code>.</p>
+<p>Para aprofundar o tema, podes consultar <a href="https://pt.wikipedia.org/wiki/Maioria_absoluta" target="_blank" rel="noopener noreferrer">Maioria absoluta — Wikipédia</a> e <a href="https://docs.python.org/3/tutorial/controlflow.html" target="_blank" rel="noopener noreferrer">Condições em Python — documentação oficial</a>.</p>
+</div></body></html>
