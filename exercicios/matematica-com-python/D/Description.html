@@ -1,0 +1,61 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><title>Matemática com Python — D: Método de Hondt com Três Equipas e Quatro Mandatos</title>
+<style id="liga-uniforme-v3-css">
+html, body { max-width:none !important; width:auto !important; min-width:0 !important; }
+body { margin:0 !important; padding:0 !important; background:transparent !important; color:#213247 !important;
+font:16px/1.58 Arial,Helvetica,sans-serif !important; }
+#liga-statement-v3 {box-sizing:border-box; width:calc(100% - 44px); max-width:1220px;
+margin:22px auto 32px; padding:30px 38px 36px; background:#edf2f9;
+border:1px solid #bdccdf; border-radius:5px; color:#213247;}
+#liga-statement-v3 h1 {font:700 30px/1.22 Arial,Helvetica,sans-serif !important; color:#183653 !important; margin:0 0 20px !important;}
+#liga-statement-v3 h2 {font:700 21px/1.28 Arial,Helvetica,sans-serif !important; color:#193b63 !important; margin:22px 0 9px !important;}
+#liga-statement-v3 p {margin:0 0 16px;}
+#liga-statement-v3 a {color:#11599a !important; text-decoration:underline;}
+#liga-statement-v3 img {max-width:360px !important; width:auto !important; height:auto !important; display:block; border-radius:6px;}
+#liga-statement-v3 code,#liga-statement-v3 pre {font-family:Consolas,'Courier New',monospace;}
+#liga-statement-v3 .liga-exemplo-v3 {margin:12px 0 20px; max-width:880px;}
+#liga-statement-v3 .liga-exemplo-v3 table {width:100%; border-collapse:collapse; table-layout:fixed;}
+#liga-statement-v3 .liga-exemplo-v3 th {text-align:left; background:#d6e4f3; color:#183653; padding:8px 12px; border:1px solid #b9cbe0;}
+#liga-statement-v3 .liga-exemplo-v3 td {vertical-align:top; background:#f9fbff; padding:10px 12px; border:1px solid #b9cbe0; overflow-wrap:anywhere;}
+#liga-statement-v3 .liga-exemplo-v3 pre {font-size:15px;line-height:1.55; white-space:pre-wrap; margin:0;}
+#liga-statement-v3 ul {margin:0 0 16px; padding-left:25px;}
+@media(max-width:700px){#liga-statement-v3{width:calc(100% - 20px);padding:20px 17px; margin:10px auto;}
+#liga-statement-v3 h1{font-size:25px !important;}}
+</style></head><body>
+<!-- MATEMATICA_COM_PYTHON_A_F_2026 -->
+<div id="liga-statement-v3">
+<h1>D — Método de Hondt com Três Equipas e Quatro Mandatos</h1>
+<p><img src="esquema.png" width="360" alt="Três equipas a disputar quatro lugares"></p>
+<p>O clube de robótica da escola vai realizar uma nova eleição para a sua direção. Desta vez existem <strong>4 mandatos</strong> para distribuir por três equipas: <strong>Alfa, Beta e Gama</strong>.</p>
+<p>Pretende-se aplicar o Método de Hondt, comparando sucessivamente os quocientes de cada equipa e atribuindo os quatro mandatos.</p>
+<p>Considera Alfa com 300 votos, Beta com 200 e Gama com 100. Os primeiros três mandatos correspondem aos quocientes 300, 200 e 150. Para o quarto existe empate a 100 entre as três equipas; segundo o desempate deste exercício, o mandato vai para Gama, a equipa com menos votos totais. O resultado é 2 para Alfa, 1 para Beta e 1 para Gama.</p>
+<div class="liga-exemplo-v3"><table><thead><tr><th>Divisor</th><th>Alfa</th><th>Beta</th><th>Gama</th></tr></thead>
+        <tbody><tr><td>1</td><td>300</td><td>200</td><td>100</td></tr><tr><td>2</td><td>150</td><td>100</td><td>50</td></tr><tr><td>3</td><td>100</td><td>66,67</td><td>33,33</td></tr><tr><td>4</td><td>75</td><td>50</td><td>25</td></tr></tbody></table></div>
+<p>Em cada atribuição, o quociente de uma equipa corresponde a <strong>votos / (mandatos já recebidos + 1)</strong>. Em empate escolhe-se primeiro a equipa com menos votos totais e, persistindo igualdade, a que tiver o nome alfabeticamente menor. Estes critérios aplicam-se em todas as atribuições como convenção deste exercício escolar; na aplicação legal portuguesa, a regra da lista menos votada refere-se ao empate no último mandato.</p>
+<h2>Entrada</h2>
+<p>Três números inteiros, um por linha, correspondentes aos votos das equipas Alfa, Beta e Gama, por esta ordem.</p>
+<h2>Saída</h2>
+<p>Apresentar três linhas, cada uma com o nome da equipa e o número de mandatos recebidos, separados por um espaço, pela ordem <code>Alfa</code>, <code>Beta</code>, <code>Gama</code>.</p>
+<p>Não apresentar títulos nem cálculos intermédios. A soma dos valores deve ser 4.</p>
+<h2>Restrições</h2><ul>
+<li>1 ≤ votos de cada equipa ≤ 100 000.</li>
+<li>Exatamente três equipas e quatro mandatos.</li>
+<li>Uma equipa pode receber vários ou nenhum mandato. Comparar quocientes sem arredondamentos.</li>
+</ul>
+<h2>Exemplos</h2>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 1</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>300
+200
+100</pre></td><td><pre>Alfa 2
+Beta 1
+Gama 1</pre></td></tr></tbody></table></div>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 2</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>500
+100
+50</pre></td><td><pre>Alfa 4
+Beta 0
+Gama 0</pre></td></tr></tbody></table></div>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 3</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>100
+300
+200</pre></td><td><pre>Alfa 1
+Beta 2
+Gama 1</pre></td></tr></tbody></table></div>
+<h2>Nota</h2><p>Inicialmente todas as equipas têm zero mandatos. Para escolher o próximo mandato, compara-se votos/(mandatos já recebidos + 1). Empates entre quocientes são resolvidos pela equipa com menos votos totais; se ainda houver empate, pelo nome alfabeticamente menor. Estes critérios são aplicados em cada atribuição como convenção escolar para garantir um resultado único.</p>
+</div></body></html>
