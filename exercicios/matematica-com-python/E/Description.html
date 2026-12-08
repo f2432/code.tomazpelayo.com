@@ -1,0 +1,86 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><title>Matemática com Python — E: Eleição do Delegado com Número Variável de Candidatos</title>
+<style id="liga-uniforme-v3-css">
+html, body { max-width:none !important; width:auto !important; min-width:0 !important; }
+body { margin:0 !important; padding:0 !important; background:transparent !important; color:#213247 !important;
+font:16px/1.58 Arial,Helvetica,sans-serif !important; }
+#liga-statement-v3 {box-sizing:border-box; width:calc(100% - 44px); max-width:1220px;
+margin:22px auto 32px; padding:30px 38px 36px; background:#edf2f9;
+border:1px solid #bdccdf; border-radius:5px; color:#213247;}
+#liga-statement-v3 h1 {font:700 30px/1.22 Arial,Helvetica,sans-serif !important; color:#183653 !important; margin:0 0 20px !important;}
+#liga-statement-v3 h2 {font:700 21px/1.28 Arial,Helvetica,sans-serif !important; color:#193b63 !important; margin:22px 0 9px !important;}
+#liga-statement-v3 p {margin:0 0 16px;}
+#liga-statement-v3 a {color:#11599a !important; text-decoration:underline;}
+#liga-statement-v3 img {max-width:360px !important; width:auto !important; height:auto !important; display:block; border-radius:6px;}
+#liga-statement-v3 code,#liga-statement-v3 pre {font-family:Consolas,'Courier New',monospace;}
+#liga-statement-v3 .liga-exemplo-v3 {margin:12px 0 20px; max-width:880px;}
+#liga-statement-v3 .liga-exemplo-v3 table {width:100%; border-collapse:collapse; table-layout:fixed;}
+#liga-statement-v3 .liga-exemplo-v3 th {text-align:left; background:#d6e4f3; color:#183653; padding:8px 12px; border:1px solid #b9cbe0;}
+#liga-statement-v3 .liga-exemplo-v3 td {vertical-align:top; background:#f9fbff; padding:10px 12px; border:1px solid #b9cbe0; overflow-wrap:anywhere;}
+#liga-statement-v3 .liga-exemplo-v3 pre {font-size:15px;line-height:1.55; white-space:pre-wrap; margin:0;}
+#liga-statement-v3 ul {margin:0 0 16px; padding-left:25px;}
+@media(max-width:700px){#liga-statement-v3{width:calc(100% - 20px);padding:20px 17px; margin:10px auto;}
+#liga-statement-v3 h1{font-size:25px !important;}}
+</style></head><body>
+<!-- MATEMATICA_COM_PYTHON_A_F_2026 -->
+<div id="liga-statement-v3">
+<h1>E — Eleição do Delegado com Número Variável de Candidatos</h1>
+<p><img src="esquema.png" width="360" alt="Vários candidatos, boletins de voto e gráfico de resultados"></p>
+<p>Numa turma do ensino secundário vão realizar-se eleições para delegado de turma. Desta vez, <strong>o número de candidatos não é conhecido antecipadamente</strong>. Cada candidato apresenta-se à eleição e os alunos votam naquele que pretendem eleger.</p>
+<p>Pretende-se criar um programa que receba o número de candidatos, os respetivos nomes e os votos obtidos por cada um, calcule o total de votos e as percentagens e determine se alguém venceu à primeira volta por <strong>maioria absoluta (mais de 50% dos votos válidos)</strong>.</p>
+<p>Se ninguém conseguir maioria absoluta, há uma segunda volta entre os dois candidatos mais votados, apresentados por ordem decrescente de votos. Em empate, utiliza-se a ordem alfabética dos nomes, como convenção do exercício.</p>
+<h2>Entrada</h2>
+<p>Na primeira linha, um inteiro <code>N</code> com o número de candidatos. Nas <code>N</code> linhas seguintes, os nomes dos candidatos, um por linha. Nas <code>N</code> linhas seguintes, os respetivos votos, também um por linha e pela mesma ordem dos nomes.</p>
+<h2>Saída</h2>
+<p>Na primeira linha, apresentar <code>TOTAL X</code>, onde <code>X</code> é a soma de todos os votos.</p>
+<p>Nas <code>N</code> linhas seguintes, apresentar <code>Nome P</code>, com o nome exatamente como foi lido, pela ordem de entrada, e <code>P</code> a percentagem com uma casa decimal, sem o símbolo %.</p>
+<p>Se houver maioria absoluta, apresentar <code>VENCEDOR</code> e, na linha seguinte, o nome do candidato vencedor. Caso contrário, apresentar <code>SEGUNDA_VOLTA</code> e, nas duas linhas seguintes, os nomes dos dois candidatos mais votados, segundo os critérios de ordenação estabelecidos. Não apresentar mensagens adicionais.</p>
+<h2>Restrições</h2><ul>
+<li>3 ≤ N ≤ 20.</li>
+<li>0 ≤ votos de cada candidato ≤ 100 000, com 1 ≤ soma dos votos ≤ 100 000.</li>
+<li>Nomes diferentes, com uma única palavra, sem espaços nem acentos; começam por maiúscula e continuam com minúsculas.</li>
+<li>As decisões baseiam-se nos votos exatos, não nas percentagens arredondadas.</li>
+</ul>
+<h2>Exemplos</h2>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 1</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>3
+Beatriz
+Diogo
+Leonor
+13
+8
+4</pre></td><td><pre>TOTAL 25
+Beatriz 52.0
+Diogo 32.0
+Leonor 16.0
+VENCEDOR
+Beatriz</pre></td></tr></tbody></table></div>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 2</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>4
+Beatriz
+Diogo
+Leonor
+Miguel
+14
+8
+6
+2</pre></td><td><pre>TOTAL 30
+Beatriz 46.7
+Diogo 26.7
+Leonor 20.0
+Miguel 6.7
+SEGUNDA_VOLTA
+Beatriz
+Diogo</pre></td></tr></tbody></table></div>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 3</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>3
+Carla
+Ana
+Bruno
+8
+8
+8</pre></td><td><pre>TOTAL 24
+Carla 33.3
+Ana 33.3
+Bruno 33.3
+SEGUNDA_VOLTA
+Ana
+Bruno</pre></td></tr></tbody></table></div>
+<h2>Nota</h2><p>Podes guardar os nomes e os votos em listas e percorrê-los com ciclos. As percentagens são apresentadas com uma casa decimal; a maioria absoluta exige mais de metade dos votos reais.</p>
+</div></body></html>
