@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><title>I — Percursos de Entrega</title>
+<style id="liga-uniforme-v3-css">
+/* Uniformização da apresentação A–Z. Aplica-se só ao documento do enunciado. */
+html, body { max-width:none !important; width:auto !important; min-width:0 !important; }
+body { margin:0 !important; padding:0 !important; background:transparent !important;
+       color:#213247 !important; font:16px/1.58 Arial,Helvetica,sans-serif !important; }
+#liga-statement-v3 {box-sizing:border-box; width:calc(100% - 44px); max-width:1220px;
+ margin:22px auto 32px; padding:30px 38px 36px; background:#edf2f9;
+ border:1px solid #bdccdf; border-radius:5px; color:#213247; }
+/* Neutraliza a antiga moldura estreita, quando já existe a revisão anterior. */
+#liga-statement-v3 > div[style*="max-width"] {box-sizing:border-box; max-width:none !important;
+ width:100% !important; margin:0 !important; padding:0 !important; background:transparent !important;
+ border:0 !important; border-radius:0 !important; }
+#liga-statement-v3 h1 {font:700 30px/1.22 Arial,Helvetica,sans-serif !important;
+ color:#183653 !important; margin:0 0 20px !important;}
+#liga-statement-v3 h2 {font:700 21px/1.28 Arial,Helvetica,sans-serif !important;
+ color:#193b63 !important; margin:22px 0 9px !important;}
+#liga-statement-v3 p { margin:0 0 16px; }
+#liga-statement-v3 a {color:#11599a !important; text-decoration:underline;}
+#liga-statement-v3 img {max-width:360px !important; width:auto !important; height:auto !important;
+ display:block; border-radius:6px;}
+#liga-statement-v3 code,#liga-statement-v3 pre {font-family:Consolas,'Courier New',monospace;}
+#liga-statement-v3 table {max-width:880px;}
+#liga-statement-v3 .liga-exemplo-v3 { margin:12px 0 20px; max-width:880px; }
+#liga-statement-v3 .liga-exemplo-v3 table {width:100%; max-width:880px; border-collapse:collapse; table-layout:fixed;}
+#liga-statement-v3 .liga-exemplo-v3 th {text-align:left; background:#d6e4f3; color:#183653;
+ padding:8px 12px; border:1px solid #b9cbe0;}
+#liga-statement-v3 .liga-exemplo-v3 td {vertical-align:top; background:#f9fbff;
+ padding:10px 12px; border:1px solid #b9cbe0; overflow-wrap:anywhere;}
+#liga-statement-v3 .liga-exemplo-v3 pre {font-size:15px;line-height:1.55;
+ white-space:pre-wrap; margin:0;}
+@media(max-width:700px){#liga-statement-v3{width:calc(100% - 20px);padding:20px 17px; margin:10px auto;}
+#liga-statement-v3 h1{font-size:25px !important;}}
+</style>
+</head><body>
+<!-- LIGA_UNIFORME_V3 -->
+<div id="liga-statement-v3">
+<h1>I — Percursos de Entrega</h1>
+<p><img src="esquema.png" width="360" alt="Estrada com cinco pontos de entrega e uma carrinha de distribuição"></p>
+<p>Uma empresa de distribuição realiza entregas em várias localidades ligadas por uma estrada principal.</p>
+<p>Ao longo dessa estrada existem <code>N</code> pontos de entrega, numerados de 1 a N. Os pontos encontram-se dispostos pela ordem em que aparecem na estrada, e entre cada par de pontos consecutivos existe um troço com uma distância conhecida.</p>
+<p>Os veículos circulam apenas nesta estrada e podem deslocar-se nos dois sentidos. Não existem atalhos nem ligações alternativas.</p>
+<p>A empresa recebe diariamente muitos pedidos de entrega. Para planear cada percurso, necessita de calcular a distância total que um veículo terá de percorrer entre dois pontos.</p>
+<p>Como o número de pedidos pode ser muito elevado, pretende-se que as distâncias sejam calculadas de forma eficiente, evitando percorrer novamente todos os troços da estrada para cada pedido.</p>
+<p>Escreve um programa que determine a distância entre os dois pontos indicados em cada consulta.</p>
+<h2>Entrada</h2>
+<p>A primeira linha contém dois inteiros, <code>N</code> e <code>Q</code>, correspondentes ao número de pontos de entrega e ao número de consultas.</p>
+<p>A segunda linha contém <code>N − 1</code> inteiros positivos, separados por espaços. O primeiro representa a distância, em metros, entre os pontos 1 e 2, o segundo entre os pontos 2 e 3, e assim sucessivamente.</p>
+<p>Cada uma das <code>Q</code> linhas seguintes contém dois inteiros, <code>A</code> e <code>B</code>, correspondentes aos pontos de partida e de destino.</p>
+<h2>Saída</h2>
+<p>Para cada consulta, apresenta uma linha com a distância total, em metros, entre os dois pontos indicados.</p>
+<p>Se o ponto de partida e o ponto de destino forem iguais, a distância é zero.</p>
+<h2>Restrições</h2>
+<p><code>2 ≤ N ≤ 100000</code><br><code>1 ≤ Q ≤ 100000</code><br><code>1 ≤ distancia_i ≤ 1000000</code><br><code>1 ≤ A, B ≤ N</code></p>
+<h2>Exemplos</h2>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 1</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>6 4
+4 7 2 5 3
+1 4
+5 2
+3 3
+6 1</pre></td><td><pre>13
+14
+0
+21</pre></td></tr></tbody></table></div>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 2</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>2 3
+9
+1 2
+2 1
+2 2</pre></td><td><pre>9
+9
+0</pre></td></tr></tbody></table></div>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 3</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>5 3
+1000000 1000000 1000000 1000000
+1 5
+2 4
+4 5</pre></td><td><pre>4000000
+2000000
+1000000</pre></td></tr></tbody></table></div>
+</div></body></html>

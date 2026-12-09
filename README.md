@@ -7,7 +7,7 @@ O [Code Tomaz Pelayo](https://code.tomazpelayo.com) é o portal educativo de pro
 | Área | Atividades |
 | --- | --- |
 | Ensino da Programação | Exercícios e atividades das disciplinas de programação, com algoritmos, estruturas de dados e linguagens de programação. |
-| Liga de Programação | Desafios para aplicar conhecimentos, explorar estratégias e melhorar soluções, incluindo treino para as Olimpíadas Nacionais de Informática. |
+| [Liga de Programação](exercicios/liga-de-programacao/README.md) | Desafios para aplicar conhecimentos, explorar estratégias e melhorar soluções, incluindo treino para as Olimpíadas Nacionais de Informática. |
 | Clube de Programação e Sistemas Autónomos | Projetos práticos e desafios de programação, robótica e sistemas autónomos. |
 | Projetos Interdisciplinares | Atividades que ligam a programação a outras áreas, como [Matemática com Python](exercicios/matematica-com-python/README.md). |
 
