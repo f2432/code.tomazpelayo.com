@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><title>J — Classificação do Torneio</title>
+<style id="liga-uniforme-v3-css">
+/* Uniformização da apresentação A–Z. Aplica-se só ao documento do enunciado. */
+html, body { max-width:none !important; width:auto !important; min-width:0 !important; }
+body { margin:0 !important; padding:0 !important; background:transparent !important;
+       color:#213247 !important; font:16px/1.58 Arial,Helvetica,sans-serif !important; }
+#liga-statement-v3 {box-sizing:border-box; width:calc(100% - 44px); max-width:1220px;
+ margin:22px auto 32px; padding:30px 38px 36px; background:#edf2f9;
+ border:1px solid #bdccdf; border-radius:5px; color:#213247; }
+/* Neutraliza a antiga moldura estreita, quando já existe a revisão anterior. */
+#liga-statement-v3 > div[style*="max-width"] {box-sizing:border-box; max-width:none !important;
+ width:100% !important; margin:0 !important; padding:0 !important; background:transparent !important;
+ border:0 !important; border-radius:0 !important; }
+#liga-statement-v3 h1 {font:700 30px/1.22 Arial,Helvetica,sans-serif !important;
+ color:#183653 !important; margin:0 0 20px !important;}
+#liga-statement-v3 h2 {font:700 21px/1.28 Arial,Helvetica,sans-serif !important;
+ color:#193b63 !important; margin:22px 0 9px !important;}
+#liga-statement-v3 p { margin:0 0 16px; }
+#liga-statement-v3 a {color:#11599a !important; text-decoration:underline;}
+#liga-statement-v3 img {max-width:360px !important; width:auto !important; height:auto !important;
+ display:block; border-radius:6px;}
+#liga-statement-v3 code,#liga-statement-v3 pre {font-family:Consolas,'Courier New',monospace;}
+#liga-statement-v3 table {max-width:880px;}
+#liga-statement-v3 .liga-exemplo-v3 { margin:12px 0 20px; max-width:880px; }
+#liga-statement-v3 .liga-exemplo-v3 table {width:100%; max-width:880px; border-collapse:collapse; table-layout:fixed;}
+#liga-statement-v3 .liga-exemplo-v3 th {text-align:left; background:#d6e4f3; color:#183653;
+ padding:8px 12px; border:1px solid #b9cbe0;}
+#liga-statement-v3 .liga-exemplo-v3 td {vertical-align:top; background:#f9fbff;
+ padding:10px 12px; border:1px solid #b9cbe0; overflow-wrap:anywhere;}
+#liga-statement-v3 .liga-exemplo-v3 pre {font-size:15px;line-height:1.55;
+ white-space:pre-wrap; margin:0;}
+@media(max-width:700px){#liga-statement-v3{width:calc(100% - 20px);padding:20px 17px; margin:10px auto;}
+#liga-statement-v3 h1{font-size:25px !important;}}
+</style>
+</head><body>
+<!-- LIGA_UNIFORME_V3 -->
+<div id="liga-statement-v3">
+<h1>J — Classificação do Torneio</h1>
+<p><img src="esquema.png" width="360" alt="Taça e tabela simples com três participantes"></p>
+<p>Uma escola organiza um torneio de programação em que os participantes recebem pontos pela resolução dos problemas.</p>
+<p>No final do torneio, é necessário produzir uma classificação ordenada de todos os participantes.</p>
+<p>A <strong>ordenação</strong> consiste em organizar um conjunto de valores segundo um determinado critério. Em Python, é possível ordenar listas utilizando <code>sort()</code> ou <code>sorted()</code>. A ordem pode ser crescente ou decrescente e, quando existem vários dados associados a cada participante, é possível utilizar critérios adicionais para decidir a posição de cada um.</p>
+<p>Podes consultar a <a target="_blank" rel="noopener noreferrer" href="https://pt.wikipedia.org/wiki/Algoritmo_de_ordena%C3%A7%C3%A3o">Wikipédia (algoritmo de ordenação)</a> e a <a target="_blank" rel="noopener noreferrer" href="https://docs.python.org/3/howto/sorting.html">documentação oficial de Python sobre ordenação, com exemplos</a>.</p>
+<p>Cada participante tem um identificador numérico único e uma pontuação final.</p>
+<p>A classificação deve obedecer às seguintes regras:</p>
+<ol><li>Os participantes com maior pontuação aparecem primeiro.</li><li>Quando dois ou mais participantes tiverem a mesma pontuação, aparece primeiro o participante com o menor identificador.</li></ol>
+<p>Escreve um programa que produza a classificação final.</p>
+<h2>Entrada</h2>
+<p>A primeira linha contém um inteiro <code>N</code>, correspondente ao número de participantes.</p>
+<p>As <code>N</code> linhas seguintes contêm dois inteiros, identificador e pontuação, separados por um espaço.</p>
+<p>Os identificadores são únicos.</p>
+<h2>Saída</h2>
+<p>Apresenta <code>N</code> linhas, uma por participante, ordenadas segundo os critérios definidos.</p>
+<p>Cada linha deve conter o identificador e a pontuação do participante, separados por um espaço.</p>
+<h2>Restrições</h2>
+<p><code>1 ≤ N ≤ 100000</code><br><code>1 ≤ identificador ≤ 1000000000</code><br><code>0 ≤ pontuacao ≤ 10000</code></p>
+<h2>Exemplos</h2>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 1</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>5
+17 12
+4 20
+9 12
+3 20
+8 5</pre></td><td><pre>3 20
+4 20
+9 12
+17 12
+8 5</pre></td></tr></tbody></table></div>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 2</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>4
+10 0
+2 3
+7 1
+5 2</pre></td><td><pre>2 3
+5 2
+7 1
+10 0</pre></td></tr></tbody></table></div>
+<div class="liga-exemplo-v3"><p><strong>Exemplo 3</strong></p><table><thead><tr><th>Entrada</th><th>Saída</th></tr></thead><tbody><tr><td><pre>1
+99 100</pre></td><td><pre>99 100</pre></td></tr></tbody></table></div>
+</div></body></html>
